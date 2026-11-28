@@ -1,5 +1,3 @@
----
-
 # AI Prompts
 
 ### Anubis Container Name Variable
