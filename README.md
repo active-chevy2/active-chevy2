@@ -16,3 +16,9 @@ Here are some ideas to get you started:
 -->
 
 I'm an enthusiast when it comes to technology. Let's get in touch or just live alongside one another.
+
+---
+
+## My Skills
+
+[![My Skills](https://skillicons.dev/icons?i=ai,bash,debian,docker,git,github,linux,mastodon,md,ubuntu)](https://skillicons.dev)
